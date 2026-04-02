@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+  /* @layer components{
+    .btn{
+      @apply bg-yellow-500 m-5 p-2 rounded active:bg-yellow-700 shadow-lg shadow-black
+    }
+    .btn-primary{
+      @apply bg-red-500 active:bg-red-700 
+    }
+    .btn-Secondary{
+        @apply bg-gray-600 active:bg-gray-900
+    }
+    .btn-Success{
+        @apply bg-green-400 active:bg-green-800
+    }
+    .btn-LogOut{
+           @apply bg-blue-700 active:bg-blue-900
+    }
+    .btn-SignIn{
+
+    }
+   
+  } */
+
+  /* @layer components{
+    .img{
+      @apply w-90 hover:scale-105 rounded-2xl border-2 border-blue-300 hover:border-blue-500 hover:brightness-130 transform duration-700;
+    }
+  } */
